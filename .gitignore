@@ -1,0 +1,16 @@
+# Carpetas que se generan al compilar (no se suben)
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Archivos de Visual Studio y del editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
